@@ -15,7 +15,7 @@ Provide a way to retrieve certain supportive mime type files
 
 eg: Toyota_file1.xlsx = SL67 HWH, TOYOTA, WHITE
 
---------------------------------------------------------
+----------------------------------------------------------------------------------------------------------------
 
 ## Part 2 - Write a Selenium / Cucumber framework to do the following
 
@@ -39,3 +39,8 @@ Provide a screenshot of the output when you run part 2 of the test locally
 Finally, update all your code and documentation to your Github account.
 
 Duration - 48 hours.
+----------------------------------------------------------------------------------------------------------------
+
+Documentaion
+
+
