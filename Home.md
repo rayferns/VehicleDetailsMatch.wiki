@@ -41,6 +41,6 @@ Finally, update all your code and documentation to your Github account.
 Duration - 48 hours.
 ----------------------------------------------------------------------------------------------------------------
 
-Documentaion
-
+# Documentaion
+Design Pattern - Strategic POM model.
 
